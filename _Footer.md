@@ -1,1 +1,1 @@
-Para mas informacion ingresar al grupo [Open Hardware Latinoamerica](https://t.me/openhardwarelatinoamerica) seccion STM32
+Esto es una iniciativo de [Open Hardware Latinoamerica](https://t.me/openhardwarelatinoamerica) 

@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "USART_LL.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "USART_LL.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "USART_LL.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "USART_LL.md"
+                "file": "Home.md"
               }
             }
           }
@@ -148,15 +148,15 @@
   },
   "active": "2fc8c1dc336df676",
   "lastOpenFiles": [
+    "Home.md",
+    "ADC_HAL.md",
+    "_Sidebar.md",
+    "_Footer.md",
+    "USART_LL.md",
     "USART_HAL.md",
     "TIM_LL.md",
     "TIM_HAL.md",
     "STM32F103_LL.md",
-    "ADC_LL.md",
-    "STM32F103_HAL.md",
-    "STM32.md",
-    "SPI_LL.md",
-    "SPI_HAL.md",
-    "RTC_LL.md"
+    "ADC_LL.md"
   ]
 }
