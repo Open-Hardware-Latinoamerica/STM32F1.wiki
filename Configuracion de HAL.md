@@ -4,4 +4,4 @@ La configuracion se realiza atravez del archivo stm32f**4**xx_ha_config.h no es 
 
 [[STM32F103_HAL]]
 
-Volver a [HAL](HAL.md)
+Volver a [[HAL]]

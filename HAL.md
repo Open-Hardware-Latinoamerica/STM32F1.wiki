@@ -42,6 +42,6 @@ HAL_StatusTypeDef HAL_FLASHEx_OB_DeSelectPCROP(void);
 #endif
 ```
 
-## [Configuracion de HAL](Configuracion%20de%20HAL.md)
+## [[Configuracion de HAL]]
 
 
