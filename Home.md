@@ -1,6 +1,6 @@
 # Ejemplos STM32
 
-El objetivo de este proyectos es desarrollar los ejemplos básicos de los STM32. Claro, esto ya lo ofrece ST en su repo oficial, pero nosotros como Open Hardware Latinoamérica queremos hacer el nuestro propio con para que los miembros de la comunidad puedan venir acá como a tomar apuntes y ejemplos completar un proyecto más grande
+El objetivo de este proyectos es desarrollar los ejemplos básicos de los STM32. Claro, esto ya lo ofrece ST en su repo oficial, pero nosotros como [Open Hardware Latinoamérica](https://openhardwarela.com/) queremos hacer el nuestro propio con para que los miembros de la comunidad puedan venir acá como a tomar apuntes y ejemplos completar un proyecto más grande
 
 ## Base de conocimiento
 
