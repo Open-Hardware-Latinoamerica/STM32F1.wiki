@@ -38,7 +38,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
+                "sortOrder": "byModifiedTime"
               }
             }
           },
@@ -149,6 +149,7 @@
   "active": "2fc8c1dc336df676",
   "lastOpenFiles": [
     "Home.md",
+    "adjuntos/Pasted image 20230108184356.png",
     "ADC_HAL.md",
     "_Sidebar.md",
     "_Footer.md",
@@ -156,7 +157,6 @@
     "USART_HAL.md",
     "TIM_LL.md",
     "TIM_HAL.md",
-    "STM32F103_LL.md",
-    "ADC_LL.md"
+    "STM32F103_LL.md"
   ]
 }

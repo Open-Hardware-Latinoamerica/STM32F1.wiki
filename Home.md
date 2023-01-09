@@ -8,7 +8,9 @@ La base de conocimiento la estoy realizando con [obsidian](https://obsidian.md/)
 conocimiento y el flujo que va tomando la red de conocimiento.
 
 Inicialmente comenzaremos con esta red pero a medida que vayamos avanzo se comenzara bifurcar y a generar mas interconexiones.
-![[Pasted image 20230108184356.png]]
+
+![](adjuntos/2023-01-08_19-03.png)
+
 ## Iniciando por lo bajo
 
 Comenzaremos el STM32 bluepill debido a que es una placa de facil acceso para cualquier persona en latinoamerica y a medida que avancemos vamos integrando placas de mas alto nivel. esto tambien viene bien debido a que se estara preparando un curso por parte de la comunidad dedicada a esta placa y una tarjeta de desarrollo que tambien es sera parte de la comunidad

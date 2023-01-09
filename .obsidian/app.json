@@ -1,3 +1,4 @@
 {
-  "attachmentFolderPath": "./adjuntos"
+  "attachmentFolderPath": "./adjuntos",
+  "showUnsupportedFiles": true
 }
