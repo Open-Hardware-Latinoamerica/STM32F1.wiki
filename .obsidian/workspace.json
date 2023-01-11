@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Configuracion HAL.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,8 +85,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
-                "collapseAll": false,
+                "file": "Configuracion HAL.md",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Configuracion HAL.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,16 +125,16 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Configuracion HAL.md"
               }
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -149,14 +149,14 @@
   "active": "2fc8c1dc336df676",
   "lastOpenFiles": [
     "HAL.md",
+    "Configuracion HAL.md",
+    "STM32F103_HAL.md",
+    "assets/seleccion_MCU.png.md",
+    "STM32 Blue pill.md",
+    "_Sidebar.md",
     "Home.md",
     "adjuntos/Pasted image 20230108184356.png",
     "ADC_HAL.md",
-    "_Sidebar.md",
-    "_Footer.md",
-    "USART_LL.md",
-    "USART_HAL.md",
-    "TIM_LL.md",
-    "TIM_HAL.md"
+    "_Footer.md"
   ]
 }

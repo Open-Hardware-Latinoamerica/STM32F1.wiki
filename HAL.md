@@ -1,7 +1,8 @@
-# HAL
+# Hardware Abstraction Layer (HAL)
 
-## HAL data structures 
+Es una API en la cual se puede tener acceso a todo los MCU de ST independiente del hardware que lo compone.
 
+## Estructura de la API HAL
 
 Each HAL driver can contain the following data structures: 
 
@@ -45,6 +46,6 @@ HAL_StatusTypeDef HAL_FLASHEx_OB_DeSelectPCROP(void);
 #endif
 ```
 
-## [[Configuracion de HAL]]
+## [[Configuracion HAL]]
 
 
